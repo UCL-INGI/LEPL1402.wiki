@@ -12,6 +12,13 @@
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
+| [ComplexityMQC1](https://github.com/UCL-INGI/LEPL1402/tree/master/ComplexityMCQ1) | Simple MCQ on time complexity |
+| [complexityMCQ2](https://github.com/UCL-INGI/LEPL1402/tree/master/complexityMCQ2) | Harder MCQ on time complexity including complexity on trees and recursive functions |
+| [ComplextiySpaceMCQ](https://github.com/UCL-INGI/LEPL1402/tree/master/ComplexitySpaceMCQ) | MCQ on space complexity |
+| [ComplexityArraySearch](https://github.com/UCL-INGI/LEPL1402/tree/master/ComplexityArraySearch) | Code exercise on finding an element in a given array with best possible complexity |
+| [MergeSortImplementation](https://github.com/UCL-INGI/LEPL1402/tree/master/MergeSortImplementation) | Code exercise on implementation of the merge sort algorithm |
+| [MaximumSumSubarray](https://github.com/UCL-INGI/LEPL1402/tree/master/MaximumSumSubarray) | Code exercise on finding the maximum contiguous subarray in a given array |
+| [valley](https://github.com/UCL-INGI/LEPL1402/tree/master/valley) | Code exercise on finding the deepest valley and the biggest mountain in a given array |
 | [CodeAccuracy](https://github.com/UCL-INGI/LEPL1402/tree/master/CodeAccuracy) | MCQ on Pre, Post conditions and Invariants |
 | [CodeAccuracy2](https://github.com/UCL-INGI/LEPL1402/tree/master/CodeAccuracy2) | Code exercise on making assertations and implementation on code (Quicksort ) |
 | [TreeCombineWith](https://github.com/UCL-INGI/LEPL1402/tree/master/TreeCombineWith)| Code exercise on implementing a sum-merge method of two tree |
