@@ -12,6 +12,7 @@ That is a optional yaml configuration used for generating feedback(s) and determ
 | coverage_stats  | None   | Sequences of string. Possible values are "INSTRUCTION", "BRANCH", "LINE", "METHOD", "CLASS" ) (check out more in https://www.eclemma.org/jacoco/trunk/doc/counters.html )  |
 | prohibited | {} | Map that has "problem id" as key and sequences of strings as values |
 | plagiarism | false | true if we want to detect plagiarism on submission ( with [JPlag](https://inginious.info.ucl.ac.be/jplagselecttask/LEPL1402/) ). Else we don't care |
+| external_libraries | None | Sequences of subpath string to a library in the task folder. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/6) for more information |
 
 _**Warning:** IF feedback_kind == "JaCoCo" THEN YOU MUST HAVE A FLAVOUR FOLDER._
 
@@ -28,5 +29,8 @@ prohibited:
   "some_problem_id":
      - System.arraycopy 
   "other_problem_id":
-     - System.arraycopy 
+     - System.arraycopy
+external_libraries:
+  - "mySuperJavaLibrary1.jar"
+  - "mySuperJavaLibrary2.jar" 
 ```
