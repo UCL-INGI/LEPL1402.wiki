@@ -13,24 +13,27 @@ That is a optional yaml configuration used for generating feedback(s) and determ
 | prohibited | {} | Map that has "problem id" as key and sequences of strings as values |
 | plagiarism | false | true if we want to detect plagiarism on submission ( with [JPlag](https://inginious.info.ucl.ac.be/jplagselecttask/LEPL1402/) ). Else we don't care |
 | external_libraries | None | Sequences of subpath string to a library in the task folder. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/6) for more information |
+| status_message | [See config.py contents](https://github.com/UCL-INGI/LEPL1402/blob/master/%24common/fragments/config.py#L16) | Map that has "exit_code" as key (number) and string as value |
 
 _**Warning:** IF feedback_kind == "JaCoCo" THEN YOU MUST HAVE A FLAVOUR FOLDER._
 
 ## Example ?
 
 ```yaml
-has_feedback: true
-quorum: 0.7
-feedback_kind: JaCoCo
-coverage_stats:
+coverage_stats: 
   - INSTRUCTION
   - BRANCH
-prohibited:
-  "some_problem_id":
-     - System.arraycopy 
-  "other_problem_id":
-     - System.arraycopy
-external_libraries:
-  - "mySuperJavaLibrary1.jar"
-  - "mySuperJavaLibrary2.jar" 
+external_libraries: 
+  - mySuperJavaLibrary1.jar
+  - mySuperJavaLibrary2.jar
+feedback_kind: JaCoCo
+has_feedback: true
+prohibited: 
+  other_problem_id: 
+    - System.arraycopy
+  some_problem_id: 
+    - System.arraycopy
+quorum: 0.7
+status_message: 
+  2: "Cheating is not a solution in your problem in life"
 ```
