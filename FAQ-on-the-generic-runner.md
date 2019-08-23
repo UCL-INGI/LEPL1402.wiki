@@ -8,8 +8,10 @@ Inside `$common` folder. The entrypoint file (used by [run](https://github.com/j
 ├───runfile.py         # entrypoint used by run file
 ├───libs               # folder that contains all used java libraries
 ├───fragments          # python package that contains our core modules used in runfile.py
+│   └───config.py      # python file that contains our default status messages
 │   └───constants.py   # python file that contains our constants
 │   └───coverage.py    # python file that contains our methods to extract JaCoCo results
+│   └───extraction.py  # python file that contains our extraction methods ( JaCoCo & JavaGrading )
 │   └───helper.py      # python file that contains our miscellaneous methods used everywhere
 │   └───feedback.py    # python file that contains our methods to generate feedback(s)
 ```
