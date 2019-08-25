@@ -19,7 +19,7 @@ Inside `$common` folder. The entrypoint file (used by [run](https://github.com/j
 ## What are the used Java libraries ?
 
 * [JUnit 4.12](https://junit.org/junit4/) ( with its dependancy [Hamcrest 1.3](http://hamcrest.org/JavaHamcrest/) )
-* [JavaGrading 0-3.2 (with feedbacks)](https://github.com/GuillaumeDerval/JavaGrading)
+* [JavaGrading 0.5.1](https://github.com/GuillaumeDerval/JavaGrading)
 * [JaCoCo-0.8.4 Agent and CLI](https://www.eclemma.org/jacoco/)
 
 ## What is the workflow of our runner for a task ?
