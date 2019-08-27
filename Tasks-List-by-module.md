@@ -2,11 +2,13 @@
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
+|[Introduction](https://github.com/UCL-INGI/LEPL1402/tree/master/Introduction)| Code exercise to introduce java to students |
+|[LearnExceptions](https://github.com/UCL-INGI/LEPL1402/tree/master/LearnException)| Code exercise to introduce exceptions in java |
 | [Array2D](https://github.com/UCL-INGI/LEPL1402/tree/master/Array2D)| Code exercise to help students to make distinction between multidimensional array and matrix |
 | [AccessModifiers](https://github.com/UCL-INGI/LEPL1402/tree/master/AccessModifiers)  | MCQ on modifiers / packages |
 | [CommonErrors](https://github.com/UCL-INGI/LEPL1402/tree/master/CommonErrors) | MCQ on some common Java programming errors |
 | [StringUtils](https://github.com/UCL-INGI/LEPL1402/tree/master/StringUtils)| Code exercise on implementing several common methods inspired from java's String API |
-
+| [Casting](https://github.com/UCL-INGI/LEPL1402/tree/master/Casting) | Theorical questions on type casting in java |
 
 ### Module 2 | Complexity, Arborescent data structures, Basic algorihtms, Invariants and proof of correctness
 
@@ -24,13 +26,14 @@
 | [TreeCombineWith](https://github.com/UCL-INGI/LEPL1402/tree/master/TreeCombineWith)| Code exercise on implementing a sum-merge method of two tree |
 | [TreeInorder](https://github.com/UCL-INGI/LEPL1402/tree/master/TreeInorder)| Code exercise on implementing two different version of an "in-order" tree traversal : a recursive version and  an iterative version |
 | [TreeSame](https://github.com/UCL-INGI/LEPL1402/tree/master/TreeSame)| Code exercise on implenting the method equals for Node and Tree |
+|[BubbleSortInvariant](https://github.com/UCL-INGI/LEPL1402/tree/master/BubbleSortInvariant)| MCQ on invariant of the bubble sort algorithm |
+| [Fibonacci](https://github.com/UCL-INGI/LEPL1402/tree/master/Fibonacci) | Code exercise on recursive / iterative implementation of the same method  |
+|[HanoiTower](https://github.com/UCL-INGI/LEPL1402/tree/master/HanoiTower)| Code exercise on Hanoi Tower. Recursive exercise |
 
 ### Module 3 | Object Oriented Programming (inheritance, generics, etc), Abstract Data Types
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
-| [AbstractClass](https://github.com/UCL-INGI/LEPL1402/tree/master/AbstractClass)| Code exercise on abstract class (Shape) |
-| [Casting](https://github.com/UCL-INGI/LEPL1402/tree/master/Casting) | MCQ on casting operations |
 | [CircularLL](https://github.com/UCL-INGI/LEPL1402/tree/master/CircularLL) | Code exercise on implementing a Circular linked list |
 | [Generics](https://github.com/UCL-INGI/LEPL1402/tree/master/Generics)| Code exercise  on a recursive structure with interfaces like Predicate / Function |
 | [Generics2](https://github.com/UCL-INGI/LEPL1402/tree/master/Generics2)| Code exercise on genericity (based on previous task) |
@@ -52,12 +55,19 @@
 | [Observer](https://github.com/UCL-INGI/LEPL1402/tree/master/Observer)| Code exercise on the Observer design pattern |
 | [VisitorBasic](https://github.com/UCL-INGI/LEPL1402/tree/master/VisitorBasic) |  Code exercise on the Visitor design pattern (beginner) |
 | [Visitor](https://github.com/UCL-INGI/LEPL1402/tree/master/Visitor) | Code exercise on the Visitor design pattern (advanced) |
+| [AbstractClass](https://github.com/UCL-INGI/LEPL1402/tree/master/AbstractClass)| Code exercise on abstract class (Shape) |
 
 ### Module 5 | Functional Programming and Lambda, Recursive Programming
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
-| [Fibonacci](https://github.com/UCL-INGI/LEPL1402/tree/master/Fibonacci) | Code exercise on recursive / iterative implementation of the same method  |
+|[LambdaExpressioninJava](https://github.com/UCL-INGI/LEPL1402/tree/master/LambdaExpressioninJava)| Code exercises on lambda expressions |
+|[ComparatorvsComparable](https://github.com/UCL-INGI/LEPL1402/tree/master/ComparatorvsComparable)| Code exercise on comparator and comparable |
+|[Optional](https://github.com/UCL-INGI/LEPL1402/tree/master/Optional)| Code exercise on Optional |
+|[FList](https://github.com/UCL-INGI/LEPL1402/tree/master/FList)| Code exercise on functional linked lists |
+|[FListMergeSort](https://github.com/UCL-INGI/LEPL1402/tree/master/FListMergeSort)| Code exercise on the merge sort algorithm with functional linked lists |
+|[FTree](https://github.com/UCL-INGI/LEPL1402/tree/master/FTree)| Code exercise on functional immutable tree |
+|[InfiniteStreams](https://github.com/UCL-INGI/LEPL1402/tree/master/InfiniteStreams)| Code exercise on infinite streams |
 | [Streams](https://github.com/UCL-INGI/LEPL1402/tree/master/Streams)| Code exercise on function programming with Streams (Beginner) |
 | [Streams2](https://github.com/UCL-INGI/LEPL1402/tree/master/Streams2)| Code exercise on function programming with Streams (Advanced) |
 
@@ -66,5 +76,9 @@
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
 | [ProducerConsumer](https://github.com/UCL-INGI/LEPL1402/tree/master/ProducerConsumer) | Code exercise on implementing the famous Producer / Consumer problem |
+|[Future](https://github.com/UCL-INGI/LEPL1402/tree/master/Future)| Code exercise on Future |
+|[BoundedBuffer](https://github.com/UCL-INGI/LEPL1402/tree/master/BoundedBuffer)| Code exercise on a bounded buffer with threads |
+|[CyclicBarrier](https://github.com/UCL-INGI/LEPL1402/tree/master/CyclicBarrier)| Code exercise on a cyclic barrier with threads |
+|[ParallelelMergeSort](https://github.com/UCL-INGI/LEPL1402/tree/master/ParallelelMergeSort)| Code exercise on a merge sort parallel with threads |
 | [SharedCounter](https://github.com/UCL-INGI/LEPL1402/tree/master/SharedCounter) | Code exercise on handling shared counter with threads |
 | [ThreadsIntroduction](https://github.com/UCL-INGI/LEPL1402/tree/master/ThreadsIntroduction)| Code exercise to introduce the usage of threads |
