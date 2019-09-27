@@ -9,3 +9,7 @@
 **Coverage testing reported by our runner**
 
 ![image](https://user-images.githubusercontent.com/9306961/65790947-f7157780-e160-11e9-91ed-bbdbf763177f.png)
+
+**When student doesn't meet requirements:**
+
+![image](https://user-images.githubusercontent.com/9306961/65794519-98ec9280-e168-11e9-843b-086e4609a44a.png)
