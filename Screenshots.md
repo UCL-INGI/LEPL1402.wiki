@@ -13,3 +13,7 @@
 **When student doesn't meet requirements:**
 
 ![image](https://user-images.githubusercontent.com/9306961/65794519-98ec9280-e168-11e9-843b-086e4609a44a.png)
+
+**When student uses a prohibited statement ( or forgets a required one ) :** 
+
+![image](https://user-images.githubusercontent.com/9306961/66846370-07579000-ef72-11e9-9c39-7ed98442c6ed.png)
