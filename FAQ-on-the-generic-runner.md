@@ -1,6 +1,6 @@
 ## Where it is located ?
 
-Inside `$common` folder. The entrypoint file (used by [run](https://github.com/jy95/LEPL1402/wiki/Common-Code#run-file) file) is `runfile.py` 
+Inside `$common` folder. The entrypoint file (used by [run](https://github.com/UCL-INGI/LEPL1402/wiki/Common-Code#run-file) file) is `runfile.py` 
 
 ## What does it contain ?
 
@@ -25,7 +25,7 @@ Inside `$common` folder. The entrypoint file (used by [run](https://github.com/j
 ## What is the workflow of our runner for a task ?
 
 1. Loads the `feedback_settings.yaml` to override default settings, if present
-2. Checks the presence of prohibited instruction(s) inside student code sample(s)
+2. Checks the presence of prohibited/required instruction(s) inside student code sample(s)
 3. Inserts student code sample(s) into the right templates file(s)
 4. Creates a `classes` folder ( to stores `.classes` files into a single place and thus easily create a jar file later )
 5. Compiles all `.java` files ( multi-level package supported )
