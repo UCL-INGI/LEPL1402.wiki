@@ -14,6 +14,7 @@ That is a optional yaml configuration used for generating feedback(s) and determ
 | required | {} | Map like "prohibited" but this time, we want to force the student to use some code  |  
 | plagiarism | false | true if we want to detect plagiarism on submission ( with [JPlag](https://inginious.info.ucl.ac.be/jplagselecttask/LEPL1402/) ). Else we don't care |
 | external_libraries | None | Sequences of subpath string to a library in the task folder. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/6) for more information |
+| custom_feedback_script | None | Subpath string to a python file for custom feedback. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/21) for more information |
 | status_message | [See config.py contents](https://github.com/UCL-INGI/LEPL1402/blob/master/%24common/fragments/config.py#L16) | Map that has "exit_code" as key (number) and string as value |
 
 _**Warning:** IF feedback_kind == "JaCoCo" THEN YOU MUST HAVE A FLAVOUR FOLDER._
