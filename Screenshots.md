@@ -10,6 +10,11 @@
 
 ![image](https://user-images.githubusercontent.com/9306961/65790947-f7157780-e160-11e9-91ed-bbdbf763177f.png)
 
+**Possibility to use a [custom feedback script](https://github.com/UCL-INGI/LEPL1402/pull/21)**
+
+![image](https://user-images.githubusercontent.com/9306961/68231987-669e4280-fffc-11e9-8a37-8e5229b32c57.png)
+![image](https://user-images.githubusercontent.com/9306961/68232015-73bb3180-fffc-11e9-9383-91294fc0aeec.png)
+
 **When student doesn't meet requirements:**
 
 ![image](https://user-images.githubusercontent.com/9306961/65794519-98ec9280-e168-11e9-843b-086e4609a44a.png)
