@@ -12,6 +12,7 @@ That is a optional yaml configuration used for generating feedback(s) and determ
 | coverage_stats  | None   | Sequences of string. Possible values are "INSTRUCTION", "BRANCH", "LINE", "METHOD", "CLASS" ) (check out more in https://www.eclemma.org/jacoco/trunk/doc/counters.html )  |
 | prohibited | {} | Map that has "problem id" as key and sequences of strings as values |  
 | required | {} | Map like "prohibited" but this time, we want to force the student to use some code  |  
+| usernames_for_full_log | [] | Sequences of string. Each one are a valid username provided by INGInious (See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/31#issuecomment-702631451) for an example) | 
 | plagiarism | false | true if we want to detect plagiarism on submission ( with [JPlag](https://inginious.info.ucl.ac.be/jplagselecttask/LEPL1402/) ). Else we don't care |
 | external_libraries | None | Sequences of subpath string to a library in the task folder. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/6) for more information |
 | custom_feedback_script | None | Subpath string to a python file for custom feedback. See the [PR](https://github.com/UCL-INGI/LEPL1402/pull/21) for more information |
@@ -38,4 +39,7 @@ prohibited:
 quorum: 0.7
 status_message: 
   2: "Cheating is not a solution in your problem in life"
+usernames_for_full_log: 
+  - aldubray
+  - xgillard
 ```
